@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>王大明的個人介紹</title>
+    <title>彭怡瑄的個人介紹 | 國立中興大學</title>
     <style>
-        /* 全域設定與配色 */
+        /* 全域設定與配色（採用清新森林綠呼應興大校園感） */
         :root {
-            --primary-color: #2563eb;
+            --primary-color: #15803d;
+            --primary-light: #dcfce7;
             --bg-color: #f8fafc;
             --card-bg: #ffffff;
             --text-main: #1e293b;
@@ -15,7 +16,7 @@
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Microsoft JhengHei", Arial, sans-serif;
             background-color: var(--bg-color);
             color: var(--text-main);
             line-height: 1.6;
@@ -48,6 +49,7 @@
             object-fit: cover;
             border: 4px solid var(--primary-color);
             margin-bottom: 16px;
+            background-color: #e2e8f0;
         }
 
         h1 {
@@ -71,7 +73,7 @@
             color: var(--primary-color);
         }
 
-        /* 技能標籤 */
+        /* 技能與興趣標籤 */
         .skills {
             display: flex;
             flex-wrap: wrap;
@@ -81,7 +83,7 @@
         }
 
         .skills li {
-            background: #eff6ff;
+            background: var(--primary-light);
             color: var(--primary-color);
             padding: 6px 14px;
             border-radius: 20px;
@@ -107,6 +109,7 @@
         /* 聯絡按鈕區 */
         .contact-links {
             display: flex;
+            flex-wrap: wrap;
             gap: 12px;
             margin-top: 24px;
         }
@@ -138,36 +141,41 @@
     <div class="container">
         <!-- 個人基本資料 -->
         <header class="header">
-            <img src="https://placeholder.com" alt="個人大頭照" class="avatar">
-            <h1>王大明 (David Wang)</h1>
-            <p class="tagline">前端工程師 / UI 設計愛好者 / 咖啡成癮者</p>
+            <img src="https://placeholder.com" alt="彭怡瑄的大頭照" class="avatar">
+            <h1>彭怡瑄</h1>
+            <p class="tagline">國立中興大學 大三學生 / 持續探索與學習中</p>
         </header>
 
         <!-- 關於我 -->
         <section>
             <h2>關於我</h2>
-            <p>你好！我是一位熱愛網頁開發與介面設計的工程師。喜歡將複雜的問題拆解為簡潔直覺的使用者體驗，目前專注於現代前端技術與響應式網頁設計。</p>
+            <p>嗨！我是彭怡瑄，目前就讀於國立中興大學三年級。喜歡在課堂與課外活動中嘗試不同領域的挑戰，正在累積實作經驗與專業能力，歡迎與我交流學習或專案合作！</p>
         </section>
 
-        <!-- 專業技能 -->
+        <!-- 專長與興趣 -->
         <section>
-            <h2>專業技能</h2>
+            <h2>專長與興趣</h2>
             <ul class="skills">
-                <li>HTML5 & CSS3</li>
-                <li>JavaScript</li>
-                <li>響應式網頁設計 (RWD)</li>
-                <li>UI/UX 介面規劃</li>
-                <li>Git 版本控制</li>
+                <li>團隊溝通與簡報</li>
+                <li>資料分析與整理</li>
+                <li>專案企劃</li>
+                <li>網頁基礎設計</li>
+                <li>自主學習</li>
             </ul>
         </section>
 
-        <!-- 學經歷 -->
+        <!-- 校園經歷與專案 -->
         <section>
-            <h2>經歷與專案</h2>
+            <h2>學經歷與社團活動</h2>
             <div class="experience-item">
-                <p class="experience-title">前端工程師 — 某某科技公司</p>
+                <p class="experience-title">國立中興大學 — 大學部三年級</p>
                 <span class="experience-date">2024 - 至今</span>
-                <p>負責公司官方網站改版與內部管理系統介面開發，提升整體載入速度與行動裝置瀏覽體驗。</p>
+                <p>修習系上核心專業課程，並參與分組專題研究與校園活動籌備。</p>
+            </div>
+            <div class="experience-item">
+                <p class="experience-title">系學會 / 社團幹部（可替換為你的實際經歷）</p>
+                <span class="experience-date">2025 - 2026</span>
+                <p>協助規劃活動流程、跨組溝通協調與宣傳文案撰寫。</p>
             </div>
         </section>
 
@@ -175,13 +183,12 @@
         <section>
             <h2>聯絡我</h2>
             <div class="contact-links">
-                <a href="mailto:example@email.com" class="btn">寄送 Email</a>
-                <a href="https://github.com" target="_blank" class="btn btn-outline">GitHub</a>
-                <a href="https://linkedin.com" target="_blank" class="btn btn-outline">LinkedIn</a>
+                <a href="mailto:your.email@example.com" class="btn">寄送 Email</a>
+                <a href="https://instagram.com" target="_blank" class="btn btn-outline">Instagram</a>
+                <a href="https://github.com" target="_blank" class="btn btn-outline">GitHub / 作品集</a>
             </div>
         </section>
     </div>
 
 </body>
 </html>
-
